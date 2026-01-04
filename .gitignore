@@ -1,0 +1,28 @@
+# Build folders
+build/
+build-*/
+
+# Qt generated
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Executables
+*.exe
+*.app
+*.out
+
+# VS / VSCode
+.vscode/
+*.user
+*.autosave
+
+# OS
+.DS_Store
+Thumbs.db
